@@ -48,12 +48,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/1-repos-per-language.svg" />
-    <img alt="Repos per language" width="49%" src="./profile-summary-card-output/github/1-repos-per-language.svg" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/2-most-commit-language.svg" />
-    <img alt="Most commit language" width="49%" src="./profile-summary-card-output/github/2-most-commit-language.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
+    <img alt="Top languages" width="49%" src="./profile/top-langs-light.svg" />
   </picture>
 </p>
 
