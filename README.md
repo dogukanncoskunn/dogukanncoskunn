@@ -60,7 +60,7 @@
   </picture>
 </p>
 
-<br />
+<h2>🌙</h2>
 
 <p align="center">
   <img alt="ASCII art animation" width="100%" src="./assets/buse.gif" />
