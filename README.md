@@ -60,8 +60,8 @@
   </picture>
 </p>
 
-<h2>🎞️ &nbsp;In ASCII</h2>
+<br />
 
 <p align="center">
-  <img alt="ASCII art animation" width="100%" src="./assets/ascii.gif" />
+  <img alt="ASCII art animation" width="100%" src="./assets/buse.gif" />
 </p>
